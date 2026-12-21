@@ -27,6 +27,8 @@ A MERN-stack web application designed to simplify day-to-day labour and workforc
 Labour-Management-System/
 ├── client/              # React frontend
 ├── server/              # Express backend and API
+├── docs/
+│   └── screenshots/     # Development evidence screenshots
 ├── .gitignore
 └── README.md
 ```
@@ -89,6 +91,22 @@ Payable Wage = Present Days × Daily Wage
 ```
 
 Only recorded present days are included in this calculation.
+
+## Development Evidence
+
+The following screenshots document the local development and implementation process. They are supporting evidence, not screenshots of the finished application interface.
+
+### Frontend Development Server
+
+Vite started successfully and reported the local development URL.
+
+![Vite development server running](docs/screenshots/vite-server.png)
+
+### Code0-Assisted Implementation and Verification
+
+The development assistant summary records the implemented MVP features, successful frontend production build, backend syntax checks, local run commands, and current scope limitations.
+
+![Code0 implementation and verification summary](docs/screenshots/codex-implementation.png)
 
 ## Code0 AI IDE Usage
 
