@@ -151,21 +151,35 @@ Only attendance records marked **Present** contribute to the calculation.
 
 The screenshots above are repository-provided images. They are not a substitute for a live hosted demonstration.
 
-## AI Development Experience
+## AI Development Experience (Code0)
 
-The development workflow included AI-assisted coding support. However, **the available repository evidence does not establish that the following development activities were performed specifically with Code0**. The table below separates the tasks and checks that are described in the project record from tool attribution that still needs confirmation.
+Code0 was used as an AI-assisted development tool while building the frontend and backend of this Labour Management System. Overall, the code-generation and implementation support was very good: it helped move the application forward and produced useful results across both sides of the MERN stack.
 
-| Development activity | AI assistance described in the project record | Independent verification described | Evidence status |
-|---|---|---|---|
-| Dashboard UI and responsive styling | Assistance with layout and styling | Reviewed the dashboard in a browser | Task/check described; exact Code0 prompt and session evidence not attached |
-| Worker management workflow | Assistance with worker CRUD implementation | Manually tested worker management | Task/check described; exact Code0 prompt and session evidence not attached |
-| Attendance workflow | Assistance with attendance implementation | Manually checked attendance updates and duplicate protection | Task/check described; exact Code0 prompt and session evidence not attached |
-| API and MongoDB integration | Assistance with backend/API integration | Checked database connection and application data flow | Task/check described; exact Code0 prompt and session evidence not attached |
-| Debugging and build checks | Assistance investigating development issues | Project record mentions frontend production build and backend syntax checks | Task/check described; logs and exact Code0 session evidence not attached |
+### Tasks completed with Code0 assistance
 
-### What must be added for a complete Code0 activity record
+| Task | How Code0 helped | User's assessment |
+|---|---|---|
+| Frontend development | Assisted with building the React-based interface and dashboard experience. | The generated implementation was helpful and the overall output quality was good. |
+| Backend development | Assisted with the Node.js/Express backend and application-side functionality. | Code0 handled the development work well and helped speed up implementation. |
+| Frontend-backend integration | Supported work across the client and server parts of the application. | Having assistance across both layers was useful for developing the full-stack project. |
 
-For each of 3–5 tasks, add the exact Code0 prompt or action, the relevant output/change, the independent check actually run, and the observed result. Add redacted screenshots from the real Code0 session. Do not label Codex or another assistant's work as Code0 work.
+### What worked well
+
+- Code0 provided strong assistance with both frontend and backend development.
+- Its implementation output was useful and helped make progress on the project.
+- Being able to work on the full-stack application with one coding assistant was valuable.
+
+### Challenges and improvement opportunities
+
+- **Repository connection:** Connecting the project/workspace to Code0 was difficult at times and could interrupt the workflow.
+- **Time-consuming setup and connection:** Getting connected and ready to work took longer than expected, reducing the time saved by AI assistance.
+- **Panel user interface:** The Code0 panel UI could be clearer and easier to navigate, especially during project connection and ongoing development.
+
+### Overall experience
+
+My overall experience with Code0 was positive in terms of development assistance and code output. It performed well when helping with frontend and backend implementation. The biggest drawbacks were the difficulty and time involved in connecting the project, along with opportunities to improve the panel UI. A smoother connection flow, clearer connection status, and a more intuitive panel would make the experience significantly better.
+
+*This section records my qualitative experience. Exact prompts, session screenshots, and tool-generated change logs are not included here, so no unverified prompt text or test results are claimed.*
 
 ## Testing and Verification
 
