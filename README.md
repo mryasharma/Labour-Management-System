@@ -92,6 +92,20 @@ Payable Wage = Present Days × Daily Wage
 
 Only recorded present days are included in this calculation.
 
+## Screenshots
+
+### Application Dashboard
+
+The dashboard screenshot shows the Labour Management System interface, including worker count, daily attendance, and wage summary.
+
+![Labour Management System dashboard](docs/screenshots/dashboard.png)
+
+### MongoDB Atlas Database
+
+The MongoDB Atlas screenshot shows the `labour_management` database with the `workers` and `attendances` collections, confirming that application records are stored in MongoDB.
+
+![MongoDB Atlas collections](docs/screenshots/mongodb-atlas.png)
+
 ## Development Evidence
 
 The following screenshots document the local development and implementation process. They are supporting evidence, not screenshots of the finished application interface.
